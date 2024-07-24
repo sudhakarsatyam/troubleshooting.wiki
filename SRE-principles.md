@@ -95,3 +95,12 @@
 - **KPI:** Key Performance Indicator
 - **AWS:** Amazon Web Services
 - **VM:** Virtual Machine
+
+**Common KPIs in SRE:**
+- **Uptime:** Percentage of time a system is operational and accessible.
+- **Response Time:** Time taken to respond to a user request.
+- **Error Rate:** Frequency of errors occurring in the system.
+- **Throughput:** Number of transactions processed in a given time period.
+- **Latency:** Time taken for a data packet to travel from source to destination.
+- **MTTR (Mean Time to Recovery):** Average time taken to recover from a failure.
+- **MTBF (Mean Time Between Failures):** Average time between failures of a system.
