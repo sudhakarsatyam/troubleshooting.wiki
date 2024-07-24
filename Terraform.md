@@ -173,6 +173,3 @@ By default, Terraform stores the state file locally in the working directory whe
 - **State management**: Use remote backends for state files to enable team collaboration and secure storage.
 - **Plan before apply**: Always run `terraform plan` before `terraform apply` to understand the changes that will be made.
 - **Lock state**: Use state locking to prevent concurrent operations from corrupting your state file.
-
-By following this guide, you can effectively use Terraform to manage and automate your infrastructure.
-```
