@@ -11,7 +11,7 @@
 
 ## Service Level Objectives
 **Goal:** Measure service reliability  
-**Key Concepts:** SLOs, SLAs, SLIs  
+**Key Concepts:** SLOs, SLAs, SLIs, KPIs  
 **How to Achieve:**  
 - Identify business goals and KPIs
 - Establish clear SLOs based on these KPIs (e.g., 99.9% uptime, 2-second load time)
@@ -85,3 +85,49 @@
 - Foster a culture of continuous improvement by encouraging team members to experiment with new approaches and tools
 - Set up a feedback loop where team members can suggest improvements to SRE practices and training programs
 - Regularly update training content based on the latest industry trends and best practices
+
+# Abbreviations
+
+- **SRE:** Site Reliability Engineering
+- **SLO:** Service Level Objective
+- **SLA:** Service Level Agreement
+- **SLI:** Service Level Indicator
+- **KPI:** Key Performance Indicator
+- **AWS:** Amazon Web Services
+- **VM:** Virtual Machine
+
+# Key Performance Indicators (KPIs)
+**Definition:**  
+Key Performance Indicators (KPIs) are measurable values that demonstrate how effectively an organization is achieving key business objectives. They are used to evaluate success at reaching targets.
+
+**How to Identify KPIs:**
+1. **Align with Business Goals:**
+   - Ensure KPIs are directly linked to the strategic goals of the organization.
+   - Example: If customer satisfaction is a key goal, a relevant KPI might be the Net Promoter Score (NPS).
+
+2. **Be Specific and Measurable:**
+   - KPIs should be clear and quantifiable.
+   - Example: Average response time for customer service queries.
+
+3. **Be Achievable:**
+   - Set realistic KPIs that are attainable given the resources and time.
+   - Example: Increase website uptime to 99.9%.
+
+4. **Be Relevant:**
+   - Choose KPIs that are relevant to the department or team's function.
+   - Example: Number of resolved incidents for an IT support team.
+
+5. **Be Time-bound:**
+   - KPIs should have a specific timeframe for achievement.
+   - Example: Achieve a 20% increase in sales over the next quarter.
+
+**Common KPIs in SRE:**
+- **Uptime:** Percentage of time a system is operational and accessible.
+- **Response Time:** Time taken to respond to a user request.
+- **Error Rate:** Frequency of errors occurring in the system.
+- **Throughput:** Number of transactions processed in a given time period.
+- **Latency:** Time taken for a data packet to travel from source to destination.
+- **MTTR (Mean Time to Recovery):** Average time taken to recover from a failure.
+- **MTBF (Mean Time Between Failures):** Average time between failures of a system.
+- **Error Budget:** The acceptable level of unreliability, calculated as the difference between 100% reliability and the target reliability (e.g., 99.9% uptime goal means 0.1% error budget).
+
