@@ -3,7 +3,7 @@ SRE Templates<br/>
 [Production_Meeting_of_Minutes.xlsx](https://github.com/user-attachments/files/16410953/Production_Meeting_of_Minutes.xlsx)<br/>
 [Launch_Coordination_Checklist_SRE.xlsx](https://github.com/user-attachments/files/16410954/Launch_Coordination_Checklist_SRE.xlsx)<br/>
 [SRE_Metrics_Management_Template.xlsx](https://github.com/user-attachments/files/16410955/SRE_Metrics_Management_Template.xlsx)<br/>
-[Availability_Table_SRE.xlsx]
+
 # Availability Table
 
 ## Service Availability Metrics
@@ -31,6 +31,5 @@ SRE Templates<br/>
 This table provides a snapshot of the availability of key services, including their error budgets. Regular review of these metrics helps ensure that we meet our SLAs and SLOs, and identify areas for improvement.
 
 
-
-(https://github.com/user-attachments/files/16410957/Availability_Table_SRE.xlsx)<br/>
+[Availability_Table_SRE.xlsx] (https://github.com/user-attachments/files/16410957/Availability_Table_SRE.xlsx)<br/>
 [SLO_Management_Template.xlsx](https://github.com/user-attachments/files/16410958/SLO_Management_Template.xlsx)<br/>
