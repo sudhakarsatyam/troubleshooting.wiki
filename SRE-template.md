@@ -5,5 +5,7 @@
 * [SRE_Metrics_Management_Template.xlsx](https://github.com/user-attachments/files/16410955/SRE_Metrics_Management_Template.xlsx)<br/>
 * [Availability_Table_SRE.xlsx](https://github.com/user-attachments/files/16410957/Availability_Table_SRE.xlsx)<br/>
 * [SLO_Management_Template.xlsx](https://github.com/user-attachments/files/16410958/SLO_Management_Template.xlsx)<br/>
+* [SLO Documentation.docx](https://github.com/user-attachments/files/16426621/SLO.Documentation.docx)
+
 
 ***
