@@ -7,19 +7,17 @@
 ## Service Level Indicator (SLI)
 - **Metric**: [Metric Name] (e.g., Availability, Latency ,Throughput)
 - **Measurement**: [Measurement Method] (e.g., uptime percentage, response time)
-# SLO sample table
-
+## SLO sample table
 | **Category**       | **SLI Metric**                   | **Measurement Method**                      | **Target Value** | **SLO**                                         | **Notes**                                           |
 |--------------------|----------------------------------|---------------------------------------------|------------------|-------------------------------------------------|-----------------------------------------------------|
 | **Availability**   | Uptime Percentage                | Monitoring tool (e.g., uptime robot)        | 99.95%           | Service should be available 99.95% of the time   | Includes both planned and unplanned downtime        |
 | **Latency**        | 95th Percentile Response Time    | Application performance monitoring (APM)    | < 300ms          | 95% of requests should have a response time < 300ms | Measured over a 1-hour rolling window               |
-| **Error Rate**     | HTTP 5xx Error Rate              | Log analysis tool (e.g., ELK stack)         | < 0.1%           | Less than 0.1% of requests should result in 5xx errors | Aggregated over a 24-hour period                     |
+| **Error Rate**     | HTTP 5xx Error Rate              | Log analysis tool          | < 0.1%           | Less than 0.1% of requests should result in 5xx errors | Aggregated over a 24-hour period                     |
 | **Throughput**     | Requests per Second (RPS)        | Web server logs                             | > 1000 RPS       | System should handle more than 1000 requests per second | Measured continuously                              |
 | **Capacity**       | CPU Usage                        | Server monitoring tool (e.g., Prometheus)   | < 70%            | Average CPU usage should be below 70%            | Measured over a 5-minute interval                   |
 | **Reliability**    | Mean Time to Recovery (MTTR)     | Incident management system                  | < 30 minutes     | Average recovery time from incidents should be less than 30 minutes | Excludes planned maintenance                        |
 | **Security**       | Number of Security Incidents     | Security monitoring tools                   | 0                | No security incidents per month                  | Monthly review and audit                            |
 | **User Experience**| User Satisfaction Score          | User surveys                                | > 90%            | User satisfaction should be above 90%            | Quarterly survey                                    |
-
 
 
 ##  Architecture diagram
