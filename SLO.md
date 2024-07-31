@@ -5,9 +5,9 @@
 - **Objective**: Ensure the service is available and responsive for users.
 
 ## Service Level Indicator (SLI)
-- **Metric**: [Metric Name] (e.g., Availability, Latency ,Throughtput)
+- **Metric**: [Metric Name] (e.g., Availability, Latency ,Throughput)
 - **Measurement**: [Measurement Method] (e.g., uptime percentage, response time)
-# SLO Document Table
+# SLO sample table
 
 | **Category**       | **SLI Metric**                   | **Measurement Method**                      | **Target Value** | **SLO**                                         | **Notes**                                           |
 |--------------------|----------------------------------|---------------------------------------------|------------------|-------------------------------------------------|-----------------------------------------------------|
