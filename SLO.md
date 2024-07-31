@@ -41,3 +41,8 @@
 - **Date**: [Date of Revision]
 - **Changes**: [Description of Changes]
 - **Approved By**: [Approver's Name]
+
+
+**Notes**:
+- The effectiveness of this document depends on revisiting SLIs every time there is any change in the system or any promotion.
+- The document needs to be revised every quarter to maintain its effectiveness.
