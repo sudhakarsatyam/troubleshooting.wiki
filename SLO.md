@@ -44,5 +44,5 @@
 
 
 **Notes**:
-- The effectiveness of this document depends on revisiting SLIs every time there is any change in the system or any promotion.
-- The document needs to be revised every quarter to maintain its effectiveness.
+- The effectiveness of this document relies on regularly revisiting SLIs whenever there are changes in the system or promotions.
+- The document should be reviewed and updated quarterly to ensure it remains relevant and effective.
